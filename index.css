@@ -1,0 +1,54 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: url(Table.jpg);
+    text-align: center;
+    width: 100%;
+    height: 100vh;
+}
+h1{
+    color: rgb(179, 135, 22);
+    font-size: 70px;
+    padding: 80px;
+    font-weight: 900;
+}
+p{
+    color: white;
+    font-size: 30px;
+    padding: 20px;
+    font-weight: 900;
+ }
+ #message{
+    font-style: italic;
+ }
+ .container{
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+ }
+ .btn{
+    width: 170px;
+    text-align: center;
+    color: #016f32;
+    background: goldenrod;
+    height: 60px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    border-radius: 14px;
+    justify-content: center;
+    font-weight: 900;
+    cursor: pointer;
+    user-select: none;
+ }
+ #btn:hover{
+    background: rgb(153, 116, 22);
+    transform: scale(1.05);
+ }
+ 
